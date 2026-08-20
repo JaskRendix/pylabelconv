@@ -22,3 +22,6 @@ test = [
 
 [project.scripts]
 pylabelconv = "pylabelconv.pycli:app"
+
+[tool.pytest.ini_options]
+addopts = "--cov=src/pylabelconv --cov-report=term-missing"
