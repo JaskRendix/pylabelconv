@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pylabelconv"
+version = "1.0.0"
+description = "Production-grade YOLO to COCO dataset converter with Pydantic validation."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic",
+    "imagesize",
+    "pillow"
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+    "pytest-cov"
+]
+
+[project.scripts]
+pylabelconv = "pylabelconv.pycli:app"
